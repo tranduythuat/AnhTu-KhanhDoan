@@ -1,0 +1,91 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+
+.album {
+    width: 100%;
+
+    .content {
+        width: 100%;
+
+        .title {
+            margin: 10% 0 7%;
+            font-size: 58px;
+            color: #5e0d10;
+            font-family: $font-UVN-Buc-Thu;
+            font-weight: 300;
+        }
+
+        .swiper {
+            width: 100%;
+            aspect-ratio: 5 / 4;
+            margin: 0 auto;
+            padding-bottom: 10%;
+
+            img {
+                width: 100%;
+                height: auto;
+                // object-fit: cover;
+            }
+
+            .swiper-button-next,
+            .swiper-button-prev {
+                color: #5e0d10;
+            }
+
+            .swiper-pagination-bullet-active {
+                background: #34393dff;
+            }
+
+            .swiper-pagination-bullet {
+                width: 16px;
+                height: 16px;
+                display: inline-block;
+            }
+        }
+    }
+
+    @media (max-width: 500px) {
+        .content {
+
+            .title {
+                font-size: calc((58 / 500) * 100vw);
+            }
+
+            .swiper {
+
+                .swiper-button-next:after,
+                .swiper-button-prev:after {
+                    font-size: calc((44 / 500) * 100vw);
+                }
+
+                .swiper-pagination-bullet {
+                    width: calc((16 / 500) * 100vw);
+                    height: calc((16 / 500) * 100vw);
+                }
+            }
+        }
+    }
+}
+
+.swiper {
+    margin: 0 auto;
+    padding: 0 0 10% !important;
+}
+
+[data-preview] {
+    cursor: zoom-in;
+}
+
+.image-preview-popup {
+    max-height: 92vh;
+}
+
+.image-preview-popup img.swal2-image {
+    display: block;
+    width: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 82vh !important;
+    object-fit: contain;
+}
