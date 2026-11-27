@@ -23,7 +23,14 @@
 
         .location-block {
             width: 100%;
-            margin-top: 15%;
+            margin-top: 5%;
+
+            .calender {
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
 
             .datetime-block {
                 .label {
